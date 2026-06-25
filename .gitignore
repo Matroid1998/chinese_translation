@@ -1,0 +1,9 @@
+# Secrets — never commit your real keys
+.env
+
+# Output of translate.py
+translations.csv
+
+# Python
+__pycache__/
+*.pyc
